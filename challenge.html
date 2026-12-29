@@ -58,24 +58,24 @@
       align-items: center;
       justify-content: center;
       gap: 10px;
-      margin: 0 auto 28px;
-      max-width: 240px;
+      margin: 0 auto 16px;
+      max-width: 190px;
     }
     .pjbt-edge-logo {
       display: block;
       flex: 0 0 auto;
-      width: 76px;
-      height: 76px;
+      width: 56px;
+      height: 56px;
     }
     .pjbt-edge-wordmark {
       display: block;
       width: 240px;
-      max-width: calc(100% - 86px);
+      max-width: calc(100% - 66px);
       height: auto;
     }
     .pjbt-edge-title {
-      margin: 0 0 12px;
-      font-size: clamp(23px, 5.8vw, 28px);
+      margin: 0 0 6px;
+      font-size: clamp(20px, 5.5vw, 24px);
       font-weight: 700;
       letter-spacing: -0.025em;
       line-height: 1.35;
@@ -89,14 +89,11 @@
       line-height: 1.65;
       text-wrap: balance;
     }
-    .pjbt-edge-description-sub {
-      margin-top: 4px;
-    }
     .pjbt-edge-widget {
       box-sizing: border-box;
       width: 100%;
       max-width: 520px;
-      margin: 24px auto 0;
+      margin: 16px auto 0;
       overflow-x: auto;
       padding: 0;
       display: flex;
@@ -111,17 +108,10 @@
       line-height: 1.6;
       text-align: center;
     }
-    .pjbt-edge-help {
-      max-width: 380px;
-      margin: 20px auto 0;
-      color: var(--edge-muted);
-      font-size: 13px;
-      line-height: 1.65;
-    }
     .pjbt-edge-noscript {
       box-sizing: border-box;
       max-width: 520px;
-      margin: 24px auto 0;
+      margin: 16px auto 0;
       padding: 16px 20px;
       border: 1px solid #4db6ac;
       border-radius: 8px;
@@ -148,23 +138,18 @@
     @media (max-width: 480px) {
       body { padding: 28px 10px 20px; }
       .pjbt-edge-main { padding: 24px 0 40px; }
-      .pjbt-edge-brand { gap: 4px; margin-bottom: 22px; }
-      .pjbt-edge-logo { width: 64px; height: 64px; }
-      .pjbt-edge-wordmark { width: 168px; max-width: calc(100% - 68px); }
-      .pjbt-edge-title,
-      .pjbt-edge-description,
-      .pjbt-edge-help { padding-right: 12px; padding-left: 12px; }
-      .pjbt-edge-widget { margin-top: 24px; padding: 0; }
-      .pjbt-edge-footer { flex-direction: column; gap: 4px; }
+      .pjbt-edge-brand { gap: 4px; margin-bottom: 16px; }
+      .pjbt-edge-logo { width: 52px; height: 52px; }
+      .pjbt-edge-wordmark { width: 168px; max-width: calc(100% - 56px); }
+      .pjbt-edge-title, .pjbt-edge-description { padding-inline: 10px; }
     }
-    .pjbt-edge-help { color: #9deadd; text-wrap: balance; font-size: 14px; }
     @media (max-height: 620px) {
       body { padding-block: 14px; }
       .pjbt-edge-main { padding: 0 0 16px; }
       .pjbt-edge-brand { margin-bottom: 14px; }
       .pjbt-edge-logo { width: 48px; height: 48px; }
       .pjbt-edge-wordmark { width: 108px; }
-      .pjbt-edge-widget, .pjbt-edge-help { margin-top: 12px; }
+      .pjbt-edge-widget { margin-top: 12px; }
     }
     @media (min-width: 520px) and (max-height: 390px) {
       body { padding: 10px; }
@@ -172,7 +157,7 @@
       .pjbt-edge-brand { display: none; }
       .pjbt-edge-title { margin-bottom: 6px; }
       .pjbt-edge-description { max-width: none; font-size: 14px; }
-      .pjbt-edge-widget, .pjbt-edge-help { margin-top: 8px; }
+      .pjbt-edge-widget { margin-top: 8px; }
     }
   </style>
 </head>
@@ -183,19 +168,16 @@
       <img class="pjbt-edge-wordmark" src="pejabat-id-wordmark-putih.png" width="3600" height="759" alt="pejabat.id">
     </div>
     <h1 class="pjbt-edge-title" id="pjbt-edge-heading">Pemeriksaan keamanan</h1>
-    <p class="pjbt-edge-description">Tunggu sebentar. Cloudflare sedang memeriksa koneksi Anda.</p>
-    <p class="pjbt-edge-description pjbt-edge-description-sub">Ikuti petunjuk verifikasi jika diminta.</p>
+    <p class="pjbt-edge-description">Ikuti petunjuk jika diminta.</p>
     <noscript>
-      <p class="pjbt-edge-noscript">Aktifkan JavaScript dan izinkan cookie pada browser Anda untuk melanjutkan pemeriksaan.</p>
+      <p class="pjbt-edge-noscript">Aktifkan JavaScript dan izinkan cookie.</p>
     </noscript>
     <div class="pjbt-edge-widget" role="group" aria-label="Verifikasi keamanan Cloudflare">
       ::CF_WIDGET_BOX::
     </div>
-    <p class="pjbt-edge-help">Halaman terbuka otomatis setelah pemeriksaan berhasil.</p>
   </main>
   <footer class="pjbt-edge-footer">
-    <p>pejabat.id dilindungi oleh Cloudflare</p>
-    <p>Ray ID: <span class="pjbt-edge-ray">::RAY_ID::</span></p>
+    <p>Cloudflare Ray ID <span class="pjbt-edge-ray">::RAY_ID::</span></p>
   </footer>
 </body>
 </html>
