@@ -160,6 +160,32 @@
       .pjbt-edge-widget { margin-top: 8px; }
     }
   </style>
+  <style id="pjbt-kawung">
+@media screen and (forced-colors:none){
+    @supports (mask-composite:intersect){
+        body{position:relative;isolation:isolate}
+        body::before,body::after{
+            content:"";position:absolute;inset:0 auto 0 0;pointer-events:none;
+            width:clamp(10px,50% - 320px,180px);opacity:.25;z-index:-1;
+            background:#80cbc4;
+            mask-image:var(--pudar,linear-gradient(to right,#000,#000e 36%,#0008 68%,transparent)),
+                linear-gradient(#000,#0009 56%,#000b 91%,#0009),url("data:image/svg+xml,%3Csvg%20xmlns=%22http://www.w3.org/2000/svg%22%20viewBox=%220%200%2048%2048%22%20width=%2248%22%20height=%2248%22%3E%3Cstyle%3E%23gelap%20%7B%20color:%20%2300695c%3B%20fill:%20%23d55e1c%20%7D%23gelap:target%20%7B%20color:%20%2369c6bb%3B%20fill:%20%23ff926d%3B%20--garis:%20%2388d8ce%20%7D%3C/style%3E%3Cdefs%3E%3Cg%20id=%22kelopak%22%20stroke=%22var%28--garis%2C%20currentColor%29%22%20stroke-width=%221%22%20fill=%22currentColor%22%3E%3Cpath%20d=%22M2%202C0%2014%208%2022%2022%2022C22%208%2014%200%202%202Z%22%20fill-opacity=%22.26%22/%3E%3Cpath%20d=%22M7%207L17%2017%22%20stroke-linecap=%22round%22/%3E%3Ccircle%20r=%221.55%22%20stroke=%22none%22/%3E%3Ccircle%20cx=%2224%22%20r=%221.2%22%20fill=%22none%22/%3E%3Ccircle%20cy=%2224%22%20r=%221.2%22%20fill=%22none%22/%3E%3C/g%3E%3C/defs%3E%3Cg%20id=%22gelap%22%3E%3Cuse%20href=%22%23kelopak%22/%3E%3Cuse%20href=%22%23kelopak%22%20transform=%22translate%2848%200%29%20scale%28-1%201%29%22/%3E%3Cuse%20href=%22%23kelopak%22%20transform=%22translate%280%2048%29%20scale%281%20-1%29%22/%3E%3Cuse%20href=%22%23kelopak%22%20transform=%22translate%2848%2048%29%20scale%28-1%20-1%29%22/%3E%3Cpath%20fill-opacity=%22.93%22%20d=%22M24%2020.3%2027.7%2024%2024%2027.7%2020.3%2024Z%22/%3E%3C/g%3E%3C/svg%3E");
+            mask-size:100% 100%,100% 100%,72px 72px;
+            mask-position:0 0,0 0,-16px 0;
+            mask-composite:intersect;
+        }
+        body::after{left:auto;right:0;transform:scaleX(-1)}
+        @media(max-width:660px){
+            body::before,body::after{
+                width:32px;opacity:.31;
+                --pudar:linear-gradient(to right,#000 6px,#000d 10px,#0005 18px,transparent);
+                mask-size:100% 100%,100% 100%,30px 30px;
+                mask-position:0 0,0 0,-17px 0;
+            }
+        }
+    }
+}
+  </style>
 </head>
 <body>
   <main class="pjbt-edge-main" aria-labelledby="pjbt-edge-heading">
