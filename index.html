@@ -149,20 +149,18 @@
     }
   </style>
   <style id="pjbt-motion">
-    /*art:challenge-css*/
-    .pjbt-scan{display:block;width:clamp(92px,15vh,120px);height:auto;margin:0 auto clamp(12px,2vh,18px);color:#b2dfdb}
-    @media (max-height:540px){.pjbt-scan{width:74px;margin-bottom:8px}}
-    @media (max-height:390px){.pjbt-scan{width:54px;margin-bottom:6px}}
-    @media (prefers-reduced-motion:no-preference){
-        .pjbt-scan .scan-beam{animation:pjbt-scan 2.35s ease-in-out 2}
-        @keyframes pjbt-scan{
-            0%,100%{transform:translateY(-17px);opacity:0}
-            12%,78%{opacity:1}
-            88%{transform:translateY(19px);opacity:0}
-        }
+.pjbt-scan{display:block;width:clamp(92px,15vh,120px);height:auto;margin:0 auto clamp(12px,2vh,18px);color:#b2dfdb}
+@media (max-height:540px){.pjbt-scan{width:74px;margin-bottom:8px}}
+@media (max-height:390px){.pjbt-scan{width:54px;margin-bottom:6px}}
+@media (prefers-reduced-motion:no-preference){
+    .pjbt-scan .scan-beam{animation:pjbt-scan 2.35s ease-in-out 2}
+    @keyframes pjbt-scan{
+        0%,100%{transform:translateY(-17px);opacity:0}
+        12%,78%{opacity:1}
+        88%{transform:translateY(19px);opacity:0}
     }
-    /*/art*/
-  </style>
+}
+</style>
   <style id="pjbt-kawung">
 @media screen and (forced-colors:none){
     @supports (mask-composite:intersect){
@@ -192,7 +190,6 @@
 </head>
 <body>
   <main class="pjbt-edge-main" aria-labelledby="pjbt-edge-heading">
-    <!--art:challenge-svg-->
     <svg class="pjbt-scan" viewBox="0 0 120 104" fill="none" stroke-linejoin="round" stroke-linecap="round" aria-hidden="true">
         <path d="M60 10Q45 21 27 23v22q0 32 33 49 33-17 33-49V23Q75 21 60 10Z" fill="#4db6ac" fill-opacity=".15" stroke="currentColor" stroke-width="2.2"/>
         <g stroke="currentColor" stroke-width="2">
@@ -206,7 +203,6 @@
             <path d="M34 49h52" stroke="#a7fff0" stroke-width="2.4"/>
         </g>
     </svg>
-    <!--/art-->
     <h1 class="pjbt-edge-title" id="pjbt-edge-heading">Pemeriksaan keamanan</h1>
     <p class="pjbt-edge-description">Ikuti petunjuk jika diminta.</p>
     <noscript>
